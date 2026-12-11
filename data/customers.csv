@@ -1,0 +1,1501 @@
+customer_id,acquisition_channel,segment,signup_date
+CUST_0001,Referral,Mid Tier,2025-07-05
+CUST_0002,Organic,Discount Seeker,2025-09-06
+CUST_0003,Social Ads,Mid Tier,2025-07-12
+CUST_0004,Referral,Mid Tier,2025-06-28
+CUST_0005,Paid Search,Discount Seeker,2025-05-21
+CUST_0006,Social Ads,Mid Tier,2025-03-15
+CUST_0007,Referral,Discount Seeker,2025-03-26
+CUST_0008,Referral,Mid Tier,2025-08-12
+CUST_0009,Paid Search,High Value,2025-01-21
+CUST_0010,Organic,Discount Seeker,2025-01-26
+CUST_0011,Organic,High Value,2025-04-29
+CUST_0012,Social Ads,High Value,2025-08-21
+CUST_0013,Organic,Mid Tier,2025-07-17
+CUST_0014,Social Ads,Discount Seeker,2025-06-26
+CUST_0015,Organic,Discount Seeker,2025-06-10
+CUST_0016,Paid Search,Mid Tier,2025-02-03
+CUST_0017,Organic,High Value,2025-04-10
+CUST_0018,Paid Search,Discount Seeker,2025-01-24
+CUST_0019,Social Ads,High Value,2025-08-16
+CUST_0020,Organic,High Value,2025-08-14
+CUST_0021,Referral,Mid Tier,2025-03-19
+CUST_0022,Organic,Mid Tier,2025-03-29
+CUST_0023,Social Ads,Discount Seeker,2025-04-06
+CUST_0024,Social Ads,Discount Seeker,2025-09-24
+CUST_0025,Referral,Discount Seeker,2025-05-27
+CUST_0026,Paid Search,High Value,2025-08-17
+CUST_0027,Organic,Mid Tier,2025-05-15
+CUST_0028,Paid Search,Mid Tier,2025-07-29
+CUST_0029,Paid Search,High Value,2025-06-08
+CUST_0030,Referral,Mid Tier,2025-03-25
+CUST_0031,Referral,Mid Tier,2025-09-20
+CUST_0032,Social Ads,High Value,2025-08-01
+CUST_0033,Organic,Mid Tier,2025-08-19
+CUST_0034,Organic,Discount Seeker,2025-10-12
+CUST_0035,Organic,High Value,2025-03-16
+CUST_0036,Paid Search,Mid Tier,2025-01-28
+CUST_0037,Paid Search,Discount Seeker,2025-06-24
+CUST_0038,Organic,Discount Seeker,2025-04-08
+CUST_0039,Paid Search,Discount Seeker,2025-05-11
+CUST_0040,Referral,Mid Tier,2025-03-12
+CUST_0041,Organic,Discount Seeker,2025-04-30
+CUST_0042,Social Ads,High Value,2025-04-28
+CUST_0043,Referral,Mid Tier,2025-04-16
+CUST_0044,Organic,High Value,2025-08-11
+CUST_0045,Social Ads,Mid Tier,2025-06-27
+CUST_0046,Social Ads,Mid Tier,2025-05-23
+CUST_0047,Organic,High Value,2025-02-03
+CUST_0048,Paid Search,Discount Seeker,2025-06-21
+CUST_0049,Referral,Mid Tier,2025-02-22
+CUST_0050,Paid Search,Mid Tier,2025-04-05
+CUST_0051,Paid Search,High Value,2025-05-05
+CUST_0052,Paid Search,Mid Tier,2025-02-12
+CUST_0053,Referral,Mid Tier,2025-04-27
+CUST_0054,Referral,Mid Tier,2025-03-22
+CUST_0055,Referral,High Value,2025-09-12
+CUST_0056,Referral,Discount Seeker,2025-09-15
+CUST_0057,Organic,Discount Seeker,2025-01-02
+CUST_0058,Organic,Mid Tier,2025-06-30
+CUST_0059,Paid Search,Mid Tier,2025-07-12
+CUST_0060,Paid Search,Discount Seeker,2025-04-24
+CUST_0061,Referral,Discount Seeker,2025-05-21
+CUST_0062,Organic,Mid Tier,2025-08-25
+CUST_0063,Organic,Discount Seeker,2025-04-24
+CUST_0064,Referral,Discount Seeker,2025-01-20
+CUST_0065,Organic,Discount Seeker,2025-04-22
+CUST_0066,Organic,Mid Tier,2025-03-18
+CUST_0067,Organic,High Value,2025-04-25
+CUST_0068,Organic,High Value,2025-03-11
+CUST_0069,Paid Search,Mid Tier,2025-02-14
+CUST_0070,Organic,Mid Tier,2025-10-23
+CUST_0071,Paid Search,Mid Tier,2025-02-08
+CUST_0072,Organic,Mid Tier,2025-07-31
+CUST_0073,Social Ads,Mid Tier,2025-08-04
+CUST_0074,Paid Search,Discount Seeker,2025-07-05
+CUST_0075,Paid Search,High Value,2025-10-01
+CUST_0076,Paid Search,High Value,2025-01-02
+CUST_0077,Paid Search,Discount Seeker,2025-04-01
+CUST_0078,Referral,Discount Seeker,2025-02-25
+CUST_0079,Organic,Discount Seeker,2025-06-23
+CUST_0080,Referral,Discount Seeker,2025-07-10
+CUST_0081,Referral,Discount Seeker,2025-09-27
+CUST_0082,Organic,Mid Tier,2025-04-24
+CUST_0083,Social Ads,Mid Tier,2025-03-12
+CUST_0084,Paid Search,Mid Tier,2025-10-05
+CUST_0085,Paid Search,Mid Tier,2025-07-21
+CUST_0086,Paid Search,Discount Seeker,2025-08-18
+CUST_0087,Referral,Mid Tier,2025-05-14
+CUST_0088,Organic,Mid Tier,2025-05-15
+CUST_0089,Paid Search,Mid Tier,2025-04-27
+CUST_0090,Organic,High Value,2025-08-13
+CUST_0091,Paid Search,High Value,2025-03-05
+CUST_0092,Referral,High Value,2025-10-20
+CUST_0093,Organic,Discount Seeker,2025-02-22
+CUST_0094,Organic,Mid Tier,2025-05-19
+CUST_0095,Organic,Discount Seeker,2025-04-05
+CUST_0096,Organic,Mid Tier,2025-07-12
+CUST_0097,Organic,High Value,2025-07-24
+CUST_0098,Paid Search,High Value,2025-10-03
+CUST_0099,Paid Search,Discount Seeker,2025-08-25
+CUST_0100,Social Ads,Mid Tier,2025-03-16
+CUST_0101,Social Ads,Discount Seeker,2025-03-03
+CUST_0102,Referral,High Value,2025-09-23
+CUST_0103,Paid Search,Mid Tier,2025-05-27
+CUST_0104,Social Ads,Discount Seeker,2025-01-30
+CUST_0105,Referral,High Value,2025-09-05
+CUST_0106,Referral,Mid Tier,2025-07-14
+CUST_0107,Organic,Discount Seeker,2025-01-08
+CUST_0108,Paid Search,Mid Tier,2025-08-23
+CUST_0109,Paid Search,Mid Tier,2025-07-02
+CUST_0110,Social Ads,Mid Tier,2025-07-04
+CUST_0111,Organic,Mid Tier,2025-09-17
+CUST_0112,Paid Search,Discount Seeker,2025-05-29
+CUST_0113,Organic,Discount Seeker,2025-05-19
+CUST_0114,Organic,Mid Tier,2025-07-05
+CUST_0115,Paid Search,Discount Seeker,2025-03-01
+CUST_0116,Social Ads,High Value,2025-02-15
+CUST_0117,Referral,High Value,2025-09-11
+CUST_0118,Referral,Mid Tier,2025-03-06
+CUST_0119,Organic,Discount Seeker,2025-06-01
+CUST_0120,Organic,High Value,2025-03-22
+CUST_0121,Organic,High Value,2025-03-11
+CUST_0122,Organic,Mid Tier,2025-06-29
+CUST_0123,Paid Search,Discount Seeker,2025-08-29
+CUST_0124,Organic,High Value,2025-05-13
+CUST_0125,Paid Search,Mid Tier,2025-02-11
+CUST_0126,Organic,Discount Seeker,2025-03-15
+CUST_0127,Organic,Mid Tier,2025-02-19
+CUST_0128,Paid Search,High Value,2025-09-22
+CUST_0129,Paid Search,High Value,2025-04-06
+CUST_0130,Organic,Mid Tier,2025-04-23
+CUST_0131,Paid Search,Mid Tier,2025-01-22
+CUST_0132,Social Ads,Discount Seeker,2025-05-14
+CUST_0133,Organic,Mid Tier,2025-10-02
+CUST_0134,Organic,Mid Tier,2025-05-03
+CUST_0135,Organic,Discount Seeker,2025-07-15
+CUST_0136,Paid Search,Mid Tier,2025-02-24
+CUST_0137,Social Ads,Mid Tier,2025-02-12
+CUST_0138,Organic,Discount Seeker,2025-08-08
+CUST_0139,Referral,High Value,2025-01-20
+CUST_0140,Paid Search,Discount Seeker,2025-05-15
+CUST_0141,Organic,Discount Seeker,2025-04-06
+CUST_0142,Organic,High Value,2025-01-05
+CUST_0143,Social Ads,Mid Tier,2025-06-09
+CUST_0144,Organic,High Value,2025-10-17
+CUST_0145,Organic,High Value,2025-01-21
+CUST_0146,Paid Search,Mid Tier,2025-09-02
+CUST_0147,Organic,Mid Tier,2025-06-11
+CUST_0148,Organic,Discount Seeker,2025-08-06
+CUST_0149,Organic,Discount Seeker,2025-01-29
+CUST_0150,Paid Search,Discount Seeker,2025-09-18
+CUST_0151,Social Ads,Mid Tier,2025-01-04
+CUST_0152,Social Ads,Mid Tier,2025-09-30
+CUST_0153,Paid Search,Mid Tier,2025-07-17
+CUST_0154,Organic,High Value,2025-04-12
+CUST_0155,Paid Search,Discount Seeker,2025-01-03
+CUST_0156,Referral,Mid Tier,2025-07-03
+CUST_0157,Paid Search,High Value,2025-01-27
+CUST_0158,Referral,Discount Seeker,2025-07-02
+CUST_0159,Referral,Mid Tier,2025-08-20
+CUST_0160,Referral,High Value,2025-03-22
+CUST_0161,Paid Search,High Value,2025-03-13
+CUST_0162,Social Ads,Mid Tier,2025-03-08
+CUST_0163,Paid Search,Discount Seeker,2025-03-09
+CUST_0164,Paid Search,High Value,2025-02-04
+CUST_0165,Organic,Discount Seeker,2025-03-16
+CUST_0166,Organic,Discount Seeker,2025-07-17
+CUST_0167,Social Ads,Discount Seeker,2025-04-01
+CUST_0168,Social Ads,High Value,2025-08-23
+CUST_0169,Organic,High Value,2025-09-03
+CUST_0170,Social Ads,Discount Seeker,2025-08-17
+CUST_0171,Paid Search,Mid Tier,2025-06-11
+CUST_0172,Organic,Mid Tier,2025-04-05
+CUST_0173,Paid Search,Discount Seeker,2025-10-06
+CUST_0174,Social Ads,High Value,2025-03-03
+CUST_0175,Paid Search,Discount Seeker,2025-05-20
+CUST_0176,Paid Search,Discount Seeker,2025-05-17
+CUST_0177,Organic,Discount Seeker,2025-08-12
+CUST_0178,Social Ads,Mid Tier,2025-06-14
+CUST_0179,Social Ads,Discount Seeker,2025-08-28
+CUST_0180,Referral,Mid Tier,2025-10-03
+CUST_0181,Social Ads,Discount Seeker,2025-04-28
+CUST_0182,Social Ads,Discount Seeker,2025-09-20
+CUST_0183,Organic,Discount Seeker,2025-02-20
+CUST_0184,Organic,Mid Tier,2025-10-02
+CUST_0185,Referral,High Value,2025-02-23
+CUST_0186,Referral,High Value,2025-09-13
+CUST_0187,Organic,Mid Tier,2025-04-28
+CUST_0188,Paid Search,Mid Tier,2025-10-17
+CUST_0189,Referral,Mid Tier,2025-02-08
+CUST_0190,Paid Search,Mid Tier,2025-05-20
+CUST_0191,Social Ads,Discount Seeker,2025-09-28
+CUST_0192,Paid Search,Discount Seeker,2025-01-15
+CUST_0193,Paid Search,High Value,2025-03-21
+CUST_0194,Social Ads,Discount Seeker,2025-01-26
+CUST_0195,Paid Search,Mid Tier,2025-04-07
+CUST_0196,Paid Search,Mid Tier,2025-04-28
+CUST_0197,Organic,High Value,2025-07-05
+CUST_0198,Social Ads,Discount Seeker,2025-03-19
+CUST_0199,Paid Search,Discount Seeker,2025-02-17
+CUST_0200,Organic,Discount Seeker,2025-02-20
+CUST_0201,Referral,Discount Seeker,2025-10-09
+CUST_0202,Social Ads,Discount Seeker,2025-10-13
+CUST_0203,Organic,Mid Tier,2025-03-08
+CUST_0204,Paid Search,Mid Tier,2025-02-28
+CUST_0205,Paid Search,Mid Tier,2025-01-17
+CUST_0206,Paid Search,Discount Seeker,2025-10-15
+CUST_0207,Paid Search,High Value,2025-07-31
+CUST_0208,Referral,Mid Tier,2025-08-17
+CUST_0209,Paid Search,Discount Seeker,2025-03-29
+CUST_0210,Organic,Mid Tier,2025-07-12
+CUST_0211,Referral,Discount Seeker,2025-01-18
+CUST_0212,Organic,Mid Tier,2025-07-22
+CUST_0213,Paid Search,Discount Seeker,2025-06-23
+CUST_0214,Social Ads,Discount Seeker,2025-04-10
+CUST_0215,Referral,Mid Tier,2025-08-02
+CUST_0216,Referral,Discount Seeker,2025-07-13
+CUST_0217,Paid Search,Mid Tier,2025-05-12
+CUST_0218,Paid Search,Mid Tier,2025-02-26
+CUST_0219,Social Ads,Mid Tier,2025-01-08
+CUST_0220,Organic,Discount Seeker,2025-10-09
+CUST_0221,Organic,High Value,2025-03-26
+CUST_0222,Organic,High Value,2025-04-01
+CUST_0223,Referral,Discount Seeker,2025-07-24
+CUST_0224,Social Ads,Mid Tier,2025-03-18
+CUST_0225,Paid Search,Mid Tier,2025-04-23
+CUST_0226,Social Ads,High Value,2025-08-02
+CUST_0227,Paid Search,Mid Tier,2025-06-28
+CUST_0228,Organic,Discount Seeker,2025-07-16
+CUST_0229,Organic,High Value,2025-01-02
+CUST_0230,Paid Search,Mid Tier,2025-05-16
+CUST_0231,Paid Search,Discount Seeker,2025-05-23
+CUST_0232,Organic,High Value,2025-07-09
+CUST_0233,Social Ads,Discount Seeker,2025-02-15
+CUST_0234,Organic,Mid Tier,2025-02-17
+CUST_0235,Social Ads,Discount Seeker,2025-08-17
+CUST_0236,Social Ads,Discount Seeker,2025-07-21
+CUST_0237,Organic,Discount Seeker,2025-09-01
+CUST_0238,Referral,High Value,2025-03-23
+CUST_0239,Paid Search,Mid Tier,2025-10-27
+CUST_0240,Paid Search,Discount Seeker,2025-03-23
+CUST_0241,Social Ads,High Value,2025-07-15
+CUST_0242,Referral,High Value,2025-02-18
+CUST_0243,Paid Search,High Value,2025-10-03
+CUST_0244,Organic,Discount Seeker,2025-04-10
+CUST_0245,Organic,Discount Seeker,2025-08-29
+CUST_0246,Social Ads,Mid Tier,2025-04-10
+CUST_0247,Organic,Discount Seeker,2025-08-26
+CUST_0248,Organic,Mid Tier,2025-05-17
+CUST_0249,Organic,Mid Tier,2025-01-19
+CUST_0250,Organic,Mid Tier,2025-02-27
+CUST_0251,Referral,Mid Tier,2025-07-25
+CUST_0252,Social Ads,High Value,2025-02-27
+CUST_0253,Organic,Discount Seeker,2025-03-24
+CUST_0254,Paid Search,Discount Seeker,2025-06-12
+CUST_0255,Paid Search,Mid Tier,2025-03-17
+CUST_0256,Referral,Mid Tier,2025-02-08
+CUST_0257,Social Ads,High Value,2025-07-07
+CUST_0258,Paid Search,Discount Seeker,2025-07-26
+CUST_0259,Paid Search,Discount Seeker,2025-08-08
+CUST_0260,Organic,Discount Seeker,2025-10-11
+CUST_0261,Paid Search,Mid Tier,2025-02-07
+CUST_0262,Social Ads,High Value,2025-05-09
+CUST_0263,Organic,High Value,2025-03-12
+CUST_0264,Paid Search,High Value,2025-09-28
+CUST_0265,Social Ads,High Value,2025-06-11
+CUST_0266,Paid Search,High Value,2025-01-30
+CUST_0267,Paid Search,Discount Seeker,2025-07-27
+CUST_0268,Paid Search,High Value,2025-01-13
+CUST_0269,Paid Search,High Value,2025-03-24
+CUST_0270,Paid Search,Discount Seeker,2025-08-05
+CUST_0271,Paid Search,Mid Tier,2025-06-01
+CUST_0272,Paid Search,Discount Seeker,2025-08-17
+CUST_0273,Paid Search,Mid Tier,2025-06-21
+CUST_0274,Organic,Discount Seeker,2025-09-10
+CUST_0275,Referral,Mid Tier,2025-06-18
+CUST_0276,Organic,Mid Tier,2025-01-18
+CUST_0277,Organic,Discount Seeker,2025-01-22
+CUST_0278,Organic,Mid Tier,2025-08-22
+CUST_0279,Social Ads,Mid Tier,2025-01-12
+CUST_0280,Social Ads,Mid Tier,2025-04-23
+CUST_0281,Paid Search,High Value,2025-01-05
+CUST_0282,Paid Search,Discount Seeker,2025-04-02
+CUST_0283,Paid Search,Mid Tier,2025-06-28
+CUST_0284,Paid Search,High Value,2025-02-21
+CUST_0285,Organic,High Value,2025-05-20
+CUST_0286,Organic,Discount Seeker,2025-10-26
+CUST_0287,Paid Search,Mid Tier,2025-01-22
+CUST_0288,Organic,Mid Tier,2025-01-20
+CUST_0289,Organic,Discount Seeker,2025-03-23
+CUST_0290,Paid Search,High Value,2025-09-06
+CUST_0291,Social Ads,Discount Seeker,2025-05-02
+CUST_0292,Paid Search,Mid Tier,2025-07-11
+CUST_0293,Social Ads,High Value,2025-01-11
+CUST_0294,Paid Search,Mid Tier,2025-08-09
+CUST_0295,Social Ads,Discount Seeker,2025-01-21
+CUST_0296,Social Ads,Mid Tier,2025-08-02
+CUST_0297,Social Ads,Mid Tier,2025-02-14
+CUST_0298,Social Ads,Mid Tier,2025-09-15
+CUST_0299,Referral,Mid Tier,2025-03-30
+CUST_0300,Organic,Mid Tier,2025-02-25
+CUST_0301,Referral,Mid Tier,2025-04-12
+CUST_0302,Paid Search,Mid Tier,2025-01-01
+CUST_0303,Organic,High Value,2025-02-19
+CUST_0304,Organic,Mid Tier,2025-06-29
+CUST_0305,Social Ads,Mid Tier,2025-04-01
+CUST_0306,Organic,Mid Tier,2025-04-17
+CUST_0307,Organic,High Value,2025-08-31
+CUST_0308,Organic,Mid Tier,2025-02-07
+CUST_0309,Paid Search,Mid Tier,2025-04-29
+CUST_0310,Paid Search,High Value,2025-02-25
+CUST_0311,Organic,High Value,2025-05-25
+CUST_0312,Organic,Mid Tier,2025-04-10
+CUST_0313,Paid Search,Discount Seeker,2025-01-14
+CUST_0314,Organic,High Value,2025-01-22
+CUST_0315,Organic,Discount Seeker,2025-09-13
+CUST_0316,Organic,Mid Tier,2025-01-18
+CUST_0317,Organic,Discount Seeker,2025-08-23
+CUST_0318,Referral,Mid Tier,2025-10-02
+CUST_0319,Paid Search,Mid Tier,2025-05-20
+CUST_0320,Social Ads,Mid Tier,2025-04-04
+CUST_0321,Social Ads,Discount Seeker,2025-08-21
+CUST_0322,Organic,Mid Tier,2025-10-22
+CUST_0323,Organic,Mid Tier,2025-02-06
+CUST_0324,Organic,Mid Tier,2025-10-17
+CUST_0325,Social Ads,Discount Seeker,2025-10-11
+CUST_0326,Referral,High Value,2025-02-12
+CUST_0327,Social Ads,Mid Tier,2025-01-17
+CUST_0328,Organic,Mid Tier,2025-08-03
+CUST_0329,Organic,Discount Seeker,2025-01-24
+CUST_0330,Paid Search,Mid Tier,2025-06-30
+CUST_0331,Referral,Mid Tier,2025-01-20
+CUST_0332,Paid Search,Discount Seeker,2025-07-27
+CUST_0333,Referral,Mid Tier,2025-03-11
+CUST_0334,Social Ads,High Value,2025-01-29
+CUST_0335,Paid Search,High Value,2025-01-20
+CUST_0336,Organic,High Value,2025-02-26
+CUST_0337,Paid Search,High Value,2025-06-12
+CUST_0338,Referral,Mid Tier,2025-01-23
+CUST_0339,Paid Search,Discount Seeker,2025-08-29
+CUST_0340,Social Ads,Discount Seeker,2025-07-01
+CUST_0341,Paid Search,High Value,2025-03-31
+CUST_0342,Social Ads,Mid Tier,2025-10-23
+CUST_0343,Social Ads,High Value,2025-07-17
+CUST_0344,Organic,Discount Seeker,2025-07-21
+CUST_0345,Referral,High Value,2025-02-22
+CUST_0346,Referral,Mid Tier,2025-08-02
+CUST_0347,Social Ads,Mid Tier,2025-06-17
+CUST_0348,Paid Search,Mid Tier,2025-10-23
+CUST_0349,Organic,Mid Tier,2025-05-24
+CUST_0350,Paid Search,Discount Seeker,2025-07-23
+CUST_0351,Organic,High Value,2025-04-13
+CUST_0352,Paid Search,Discount Seeker,2025-01-13
+CUST_0353,Organic,Mid Tier,2025-02-08
+CUST_0354,Organic,Discount Seeker,2025-09-18
+CUST_0355,Organic,Discount Seeker,2025-08-10
+CUST_0356,Organic,Discount Seeker,2025-04-20
+CUST_0357,Referral,High Value,2025-07-29
+CUST_0358,Referral,Mid Tier,2025-01-02
+CUST_0359,Organic,Mid Tier,2025-01-12
+CUST_0360,Organic,Mid Tier,2025-06-02
+CUST_0361,Social Ads,Mid Tier,2025-07-07
+CUST_0362,Paid Search,Discount Seeker,2025-10-09
+CUST_0363,Paid Search,Discount Seeker,2025-08-16
+CUST_0364,Paid Search,Mid Tier,2025-03-19
+CUST_0365,Referral,Mid Tier,2025-09-02
+CUST_0366,Organic,Discount Seeker,2025-05-28
+CUST_0367,Referral,Discount Seeker,2025-09-05
+CUST_0368,Referral,High Value,2025-02-22
+CUST_0369,Organic,Mid Tier,2025-01-08
+CUST_0370,Social Ads,Discount Seeker,2025-01-18
+CUST_0371,Referral,Mid Tier,2025-10-25
+CUST_0372,Paid Search,Mid Tier,2025-01-25
+CUST_0373,Organic,Discount Seeker,2025-10-09
+CUST_0374,Organic,Discount Seeker,2025-08-07
+CUST_0375,Paid Search,Discount Seeker,2025-02-13
+CUST_0376,Paid Search,Discount Seeker,2025-09-17
+CUST_0377,Social Ads,Mid Tier,2025-02-13
+CUST_0378,Organic,Mid Tier,2025-02-12
+CUST_0379,Organic,Mid Tier,2025-06-22
+CUST_0380,Referral,Mid Tier,2025-03-28
+CUST_0381,Organic,Mid Tier,2025-03-29
+CUST_0382,Social Ads,Mid Tier,2025-02-28
+CUST_0383,Referral,Mid Tier,2025-07-02
+CUST_0384,Organic,Discount Seeker,2025-01-09
+CUST_0385,Organic,Mid Tier,2025-03-15
+CUST_0386,Social Ads,Mid Tier,2025-06-16
+CUST_0387,Referral,High Value,2025-05-26
+CUST_0388,Social Ads,High Value,2025-07-29
+CUST_0389,Paid Search,Discount Seeker,2025-03-06
+CUST_0390,Social Ads,Mid Tier,2025-07-14
+CUST_0391,Organic,High Value,2025-08-16
+CUST_0392,Paid Search,Discount Seeker,2025-04-27
+CUST_0393,Organic,Mid Tier,2025-03-19
+CUST_0394,Referral,High Value,2025-06-16
+CUST_0395,Paid Search,Mid Tier,2025-06-23
+CUST_0396,Organic,High Value,2025-01-29
+CUST_0397,Social Ads,Mid Tier,2025-06-19
+CUST_0398,Paid Search,Mid Tier,2025-02-16
+CUST_0399,Organic,High Value,2025-06-20
+CUST_0400,Organic,High Value,2025-10-07
+CUST_0401,Organic,Mid Tier,2025-06-11
+CUST_0402,Social Ads,High Value,2025-08-17
+CUST_0403,Referral,Discount Seeker,2025-04-03
+CUST_0404,Paid Search,High Value,2025-10-04
+CUST_0405,Social Ads,Mid Tier,2025-09-01
+CUST_0406,Social Ads,Mid Tier,2025-10-03
+CUST_0407,Paid Search,Mid Tier,2025-08-11
+CUST_0408,Social Ads,High Value,2025-07-14
+CUST_0409,Paid Search,Discount Seeker,2025-06-07
+CUST_0410,Social Ads,Discount Seeker,2025-10-06
+CUST_0411,Referral,High Value,2025-09-12
+CUST_0412,Referral,High Value,2025-05-06
+CUST_0413,Paid Search,Discount Seeker,2025-01-26
+CUST_0414,Social Ads,Mid Tier,2025-01-02
+CUST_0415,Paid Search,High Value,2025-03-12
+CUST_0416,Paid Search,High Value,2025-01-19
+CUST_0417,Paid Search,Mid Tier,2025-03-05
+CUST_0418,Referral,Discount Seeker,2025-02-02
+CUST_0419,Paid Search,Mid Tier,2025-10-22
+CUST_0420,Social Ads,Discount Seeker,2025-01-29
+CUST_0421,Referral,Mid Tier,2025-07-08
+CUST_0422,Paid Search,Mid Tier,2025-04-16
+CUST_0423,Paid Search,Mid Tier,2025-02-22
+CUST_0424,Paid Search,Mid Tier,2025-07-30
+CUST_0425,Organic,High Value,2025-10-19
+CUST_0426,Social Ads,High Value,2025-08-26
+CUST_0427,Paid Search,Mid Tier,2025-10-20
+CUST_0428,Social Ads,Discount Seeker,2025-06-27
+CUST_0429,Paid Search,High Value,2025-07-22
+CUST_0430,Social Ads,Mid Tier,2025-02-13
+CUST_0431,Social Ads,Mid Tier,2025-09-13
+CUST_0432,Referral,Mid Tier,2025-08-13
+CUST_0433,Referral,Discount Seeker,2025-03-18
+CUST_0434,Social Ads,Discount Seeker,2025-04-17
+CUST_0435,Paid Search,Discount Seeker,2025-07-03
+CUST_0436,Paid Search,High Value,2025-01-04
+CUST_0437,Paid Search,Mid Tier,2025-09-03
+CUST_0438,Organic,Mid Tier,2025-03-26
+CUST_0439,Referral,High Value,2025-01-23
+CUST_0440,Organic,High Value,2025-04-10
+CUST_0441,Social Ads,High Value,2025-09-08
+CUST_0442,Paid Search,Mid Tier,2025-03-24
+CUST_0443,Referral,Mid Tier,2025-06-11
+CUST_0444,Paid Search,High Value,2025-09-01
+CUST_0445,Paid Search,Discount Seeker,2025-01-11
+CUST_0446,Referral,Discount Seeker,2025-08-16
+CUST_0447,Social Ads,High Value,2025-03-28
+CUST_0448,Organic,Discount Seeker,2025-07-28
+CUST_0449,Paid Search,High Value,2025-02-26
+CUST_0450,Organic,Discount Seeker,2025-02-11
+CUST_0451,Paid Search,Discount Seeker,2025-08-25
+CUST_0452,Social Ads,High Value,2025-08-31
+CUST_0453,Referral,Discount Seeker,2025-10-22
+CUST_0454,Paid Search,Discount Seeker,2025-07-23
+CUST_0455,Paid Search,Discount Seeker,2025-05-20
+CUST_0456,Paid Search,Discount Seeker,2025-02-28
+CUST_0457,Social Ads,Mid Tier,2025-03-30
+CUST_0458,Organic,High Value,2025-07-14
+CUST_0459,Referral,Discount Seeker,2025-04-14
+CUST_0460,Organic,Mid Tier,2025-05-26
+CUST_0461,Organic,Mid Tier,2025-02-20
+CUST_0462,Paid Search,Mid Tier,2025-05-12
+CUST_0463,Social Ads,Mid Tier,2025-03-13
+CUST_0464,Organic,High Value,2025-02-03
+CUST_0465,Organic,Discount Seeker,2025-02-09
+CUST_0466,Referral,High Value,2025-06-05
+CUST_0467,Organic,Discount Seeker,2025-04-20
+CUST_0468,Social Ads,Discount Seeker,2025-01-30
+CUST_0469,Paid Search,Mid Tier,2025-06-04
+CUST_0470,Organic,Mid Tier,2025-02-19
+CUST_0471,Organic,Mid Tier,2025-01-05
+CUST_0472,Organic,Discount Seeker,2025-02-09
+CUST_0473,Paid Search,Discount Seeker,2025-05-15
+CUST_0474,Paid Search,Mid Tier,2025-10-14
+CUST_0475,Paid Search,High Value,2025-03-14
+CUST_0476,Organic,High Value,2025-03-27
+CUST_0477,Organic,Mid Tier,2025-03-14
+CUST_0478,Organic,Discount Seeker,2025-04-17
+CUST_0479,Organic,Discount Seeker,2025-08-04
+CUST_0480,Organic,High Value,2025-04-07
+CUST_0481,Organic,Discount Seeker,2025-07-17
+CUST_0482,Paid Search,Mid Tier,2025-09-27
+CUST_0483,Organic,Discount Seeker,2025-10-11
+CUST_0484,Organic,High Value,2025-06-18
+CUST_0485,Paid Search,Mid Tier,2025-08-02
+CUST_0486,Organic,Discount Seeker,2025-10-03
+CUST_0487,Organic,Mid Tier,2025-08-25
+CUST_0488,Paid Search,Mid Tier,2025-03-31
+CUST_0489,Organic,Discount Seeker,2025-02-09
+CUST_0490,Organic,High Value,2025-02-04
+CUST_0491,Referral,High Value,2025-09-22
+CUST_0492,Organic,Mid Tier,2025-06-16
+CUST_0493,Referral,Mid Tier,2025-03-30
+CUST_0494,Organic,High Value,2025-04-14
+CUST_0495,Referral,Mid Tier,2025-03-26
+CUST_0496,Organic,Discount Seeker,2025-08-29
+CUST_0497,Organic,Mid Tier,2025-07-03
+CUST_0498,Organic,Mid Tier,2025-09-21
+CUST_0499,Organic,Discount Seeker,2025-04-01
+CUST_0500,Organic,Mid Tier,2025-05-22
+CUST_0501,Referral,Discount Seeker,2025-02-06
+CUST_0502,Social Ads,Mid Tier,2025-10-19
+CUST_0503,Social Ads,Discount Seeker,2025-06-03
+CUST_0504,Organic,Mid Tier,2025-06-15
+CUST_0505,Organic,High Value,2025-05-05
+CUST_0506,Referral,Discount Seeker,2025-03-23
+CUST_0507,Organic,Mid Tier,2025-10-12
+CUST_0508,Social Ads,High Value,2025-05-27
+CUST_0509,Organic,High Value,2025-07-22
+CUST_0510,Paid Search,Mid Tier,2025-01-12
+CUST_0511,Paid Search,High Value,2025-03-24
+CUST_0512,Social Ads,Mid Tier,2025-08-30
+CUST_0513,Paid Search,High Value,2025-01-27
+CUST_0514,Paid Search,Mid Tier,2025-01-31
+CUST_0515,Organic,Mid Tier,2025-08-31
+CUST_0516,Paid Search,Mid Tier,2025-04-03
+CUST_0517,Organic,Mid Tier,2025-03-24
+CUST_0518,Referral,High Value,2025-06-19
+CUST_0519,Paid Search,Mid Tier,2025-02-28
+CUST_0520,Social Ads,Mid Tier,2025-01-13
+CUST_0521,Social Ads,Mid Tier,2025-01-02
+CUST_0522,Organic,High Value,2025-01-24
+CUST_0523,Paid Search,High Value,2025-02-17
+CUST_0524,Organic,High Value,2025-07-28
+CUST_0525,Paid Search,Mid Tier,2025-03-31
+CUST_0526,Organic,Mid Tier,2025-01-22
+CUST_0527,Social Ads,Discount Seeker,2025-01-05
+CUST_0528,Social Ads,Mid Tier,2025-05-24
+CUST_0529,Referral,Mid Tier,2025-09-10
+CUST_0530,Organic,Mid Tier,2025-04-12
+CUST_0531,Referral,High Value,2025-01-20
+CUST_0532,Referral,Mid Tier,2025-03-10
+CUST_0533,Organic,Mid Tier,2025-05-30
+CUST_0534,Organic,Mid Tier,2025-02-26
+CUST_0535,Paid Search,High Value,2025-10-21
+CUST_0536,Paid Search,Discount Seeker,2025-08-18
+CUST_0537,Organic,Discount Seeker,2025-04-14
+CUST_0538,Paid Search,High Value,2025-10-13
+CUST_0539,Paid Search,Mid Tier,2025-04-08
+CUST_0540,Social Ads,Discount Seeker,2025-02-12
+CUST_0541,Social Ads,Mid Tier,2025-10-09
+CUST_0542,Organic,Discount Seeker,2025-10-15
+CUST_0543,Social Ads,Mid Tier,2025-04-04
+CUST_0544,Social Ads,Discount Seeker,2025-06-28
+CUST_0545,Paid Search,Discount Seeker,2025-02-21
+CUST_0546,Organic,High Value,2025-07-12
+CUST_0547,Organic,Mid Tier,2025-07-27
+CUST_0548,Paid Search,Mid Tier,2025-08-01
+CUST_0549,Referral,High Value,2025-06-20
+CUST_0550,Organic,Mid Tier,2025-07-31
+CUST_0551,Organic,Discount Seeker,2025-06-16
+CUST_0552,Paid Search,High Value,2025-09-03
+CUST_0553,Paid Search,Mid Tier,2025-02-23
+CUST_0554,Social Ads,Discount Seeker,2025-05-26
+CUST_0555,Paid Search,Mid Tier,2025-05-05
+CUST_0556,Paid Search,Mid Tier,2025-06-10
+CUST_0557,Paid Search,Discount Seeker,2025-02-12
+CUST_0558,Organic,Mid Tier,2025-04-08
+CUST_0559,Organic,High Value,2025-10-14
+CUST_0560,Organic,High Value,2025-02-01
+CUST_0561,Paid Search,Discount Seeker,2025-07-10
+CUST_0562,Paid Search,Mid Tier,2025-07-19
+CUST_0563,Social Ads,Mid Tier,2025-05-23
+CUST_0564,Organic,High Value,2025-01-11
+CUST_0565,Organic,Mid Tier,2025-01-11
+CUST_0566,Referral,Discount Seeker,2025-03-24
+CUST_0567,Referral,Mid Tier,2025-01-31
+CUST_0568,Paid Search,Discount Seeker,2025-01-29
+CUST_0569,Organic,Mid Tier,2025-02-18
+CUST_0570,Organic,Mid Tier,2025-02-27
+CUST_0571,Organic,Discount Seeker,2025-09-09
+CUST_0572,Social Ads,Mid Tier,2025-07-11
+CUST_0573,Organic,Mid Tier,2025-01-10
+CUST_0574,Referral,Discount Seeker,2025-07-08
+CUST_0575,Social Ads,Mid Tier,2025-02-11
+CUST_0576,Organic,Mid Tier,2025-05-07
+CUST_0577,Social Ads,Discount Seeker,2025-01-12
+CUST_0578,Organic,High Value,2025-01-28
+CUST_0579,Social Ads,Mid Tier,2025-02-09
+CUST_0580,Organic,High Value,2025-05-11
+CUST_0581,Organic,Mid Tier,2025-05-19
+CUST_0582,Organic,High Value,2025-04-16
+CUST_0583,Paid Search,Mid Tier,2025-07-06
+CUST_0584,Organic,High Value,2025-08-05
+CUST_0585,Social Ads,Mid Tier,2025-08-07
+CUST_0586,Organic,Mid Tier,2025-06-23
+CUST_0587,Paid Search,Mid Tier,2025-06-13
+CUST_0588,Organic,Mid Tier,2025-05-28
+CUST_0589,Paid Search,Discount Seeker,2025-03-13
+CUST_0590,Paid Search,Mid Tier,2025-05-27
+CUST_0591,Social Ads,Mid Tier,2025-01-04
+CUST_0592,Organic,Discount Seeker,2025-10-17
+CUST_0593,Organic,Mid Tier,2025-04-22
+CUST_0594,Organic,High Value,2025-08-15
+CUST_0595,Paid Search,Discount Seeker,2025-10-15
+CUST_0596,Paid Search,Mid Tier,2025-05-30
+CUST_0597,Referral,High Value,2025-09-16
+CUST_0598,Organic,Mid Tier,2025-05-24
+CUST_0599,Social Ads,High Value,2025-02-09
+CUST_0600,Organic,High Value,2025-01-08
+CUST_0601,Organic,Discount Seeker,2025-02-10
+CUST_0602,Referral,High Value,2025-10-10
+CUST_0603,Social Ads,Discount Seeker,2025-05-23
+CUST_0604,Referral,Discount Seeker,2025-04-06
+CUST_0605,Social Ads,Mid Tier,2025-05-14
+CUST_0606,Referral,Discount Seeker,2025-03-18
+CUST_0607,Social Ads,Discount Seeker,2025-09-19
+CUST_0608,Paid Search,Discount Seeker,2025-10-27
+CUST_0609,Referral,Mid Tier,2025-01-26
+CUST_0610,Organic,High Value,2025-08-04
+CUST_0611,Organic,Mid Tier,2025-04-11
+CUST_0612,Referral,Mid Tier,2025-01-15
+CUST_0613,Social Ads,High Value,2025-10-04
+CUST_0614,Social Ads,Mid Tier,2025-01-19
+CUST_0615,Paid Search,High Value,2025-03-03
+CUST_0616,Referral,Discount Seeker,2025-01-08
+CUST_0617,Referral,Mid Tier,2025-05-22
+CUST_0618,Organic,High Value,2025-06-29
+CUST_0619,Paid Search,High Value,2025-04-07
+CUST_0620,Paid Search,High Value,2025-01-22
+CUST_0621,Referral,Mid Tier,2025-02-04
+CUST_0622,Organic,High Value,2025-10-08
+CUST_0623,Social Ads,Mid Tier,2025-08-30
+CUST_0624,Organic,High Value,2025-10-09
+CUST_0625,Social Ads,Mid Tier,2025-06-09
+CUST_0626,Organic,Mid Tier,2025-06-13
+CUST_0627,Referral,Mid Tier,2025-08-24
+CUST_0628,Paid Search,Mid Tier,2025-07-04
+CUST_0629,Organic,High Value,2025-05-11
+CUST_0630,Social Ads,High Value,2025-03-29
+CUST_0631,Social Ads,High Value,2025-05-26
+CUST_0632,Social Ads,Discount Seeker,2025-01-20
+CUST_0633,Paid Search,Discount Seeker,2025-02-27
+CUST_0634,Organic,Discount Seeker,2025-08-10
+CUST_0635,Paid Search,Mid Tier,2025-09-18
+CUST_0636,Paid Search,Mid Tier,2025-01-31
+CUST_0637,Referral,Mid Tier,2025-01-30
+CUST_0638,Referral,Discount Seeker,2025-01-26
+CUST_0639,Referral,Discount Seeker,2025-08-26
+CUST_0640,Social Ads,Discount Seeker,2025-04-04
+CUST_0641,Referral,Discount Seeker,2025-04-09
+CUST_0642,Social Ads,Mid Tier,2025-01-04
+CUST_0643,Paid Search,Discount Seeker,2025-10-19
+CUST_0644,Paid Search,Discount Seeker,2025-05-11
+CUST_0645,Organic,Mid Tier,2025-08-28
+CUST_0646,Social Ads,Discount Seeker,2025-08-01
+CUST_0647,Paid Search,High Value,2025-02-12
+CUST_0648,Organic,Discount Seeker,2025-08-29
+CUST_0649,Referral,Discount Seeker,2025-06-15
+CUST_0650,Paid Search,High Value,2025-07-01
+CUST_0651,Organic,Mid Tier,2025-03-02
+CUST_0652,Social Ads,High Value,2025-09-12
+CUST_0653,Referral,Discount Seeker,2025-10-07
+CUST_0654,Paid Search,Discount Seeker,2025-05-02
+CUST_0655,Social Ads,Mid Tier,2025-01-28
+CUST_0656,Organic,Discount Seeker,2025-09-12
+CUST_0657,Social Ads,High Value,2025-09-24
+CUST_0658,Paid Search,Mid Tier,2025-06-01
+CUST_0659,Organic,Mid Tier,2025-06-23
+CUST_0660,Organic,High Value,2025-03-08
+CUST_0661,Paid Search,Mid Tier,2025-01-21
+CUST_0662,Social Ads,Mid Tier,2025-10-11
+CUST_0663,Paid Search,Mid Tier,2025-05-25
+CUST_0664,Paid Search,Mid Tier,2025-03-24
+CUST_0665,Organic,Discount Seeker,2025-07-27
+CUST_0666,Referral,Mid Tier,2025-01-08
+CUST_0667,Social Ads,Discount Seeker,2025-01-24
+CUST_0668,Social Ads,Mid Tier,2025-03-14
+CUST_0669,Paid Search,Mid Tier,2025-05-16
+CUST_0670,Organic,Mid Tier,2025-04-21
+CUST_0671,Paid Search,Mid Tier,2025-02-26
+CUST_0672,Organic,Mid Tier,2025-04-16
+CUST_0673,Social Ads,Mid Tier,2025-04-11
+CUST_0674,Referral,High Value,2025-06-07
+CUST_0675,Organic,Mid Tier,2025-06-18
+CUST_0676,Organic,Mid Tier,2025-09-22
+CUST_0677,Social Ads,Mid Tier,2025-08-31
+CUST_0678,Organic,Discount Seeker,2025-03-29
+CUST_0679,Paid Search,Mid Tier,2025-09-28
+CUST_0680,Organic,Discount Seeker,2025-06-06
+CUST_0681,Paid Search,Discount Seeker,2025-02-26
+CUST_0682,Paid Search,Discount Seeker,2025-04-13
+CUST_0683,Paid Search,Discount Seeker,2025-08-11
+CUST_0684,Organic,High Value,2025-09-04
+CUST_0685,Organic,Mid Tier,2025-04-23
+CUST_0686,Organic,High Value,2025-02-17
+CUST_0687,Organic,Discount Seeker,2025-02-27
+CUST_0688,Social Ads,Mid Tier,2025-02-01
+CUST_0689,Referral,Mid Tier,2025-07-29
+CUST_0690,Organic,Discount Seeker,2025-05-31
+CUST_0691,Paid Search,High Value,2025-05-16
+CUST_0692,Social Ads,Mid Tier,2025-07-21
+CUST_0693,Paid Search,Discount Seeker,2025-09-06
+CUST_0694,Organic,High Value,2025-08-27
+CUST_0695,Social Ads,Mid Tier,2025-02-11
+CUST_0696,Organic,Discount Seeker,2025-06-26
+CUST_0697,Referral,High Value,2025-09-22
+CUST_0698,Organic,Mid Tier,2025-08-21
+CUST_0699,Referral,Mid Tier,2025-04-09
+CUST_0700,Paid Search,Mid Tier,2025-04-28
+CUST_0701,Paid Search,High Value,2025-09-25
+CUST_0702,Organic,Discount Seeker,2025-01-10
+CUST_0703,Paid Search,Discount Seeker,2025-06-07
+CUST_0704,Social Ads,High Value,2025-02-04
+CUST_0705,Paid Search,Mid Tier,2025-09-26
+CUST_0706,Organic,Mid Tier,2025-01-12
+CUST_0707,Referral,Discount Seeker,2025-01-08
+CUST_0708,Referral,Mid Tier,2025-04-09
+CUST_0709,Organic,High Value,2025-03-02
+CUST_0710,Organic,High Value,2025-05-29
+CUST_0711,Social Ads,Discount Seeker,2025-03-31
+CUST_0712,Referral,Mid Tier,2025-04-17
+CUST_0713,Social Ads,Discount Seeker,2025-06-19
+CUST_0714,Social Ads,Mid Tier,2025-06-18
+CUST_0715,Referral,Discount Seeker,2025-10-08
+CUST_0716,Paid Search,High Value,2025-05-25
+CUST_0717,Organic,High Value,2025-06-19
+CUST_0718,Paid Search,Discount Seeker,2025-07-23
+CUST_0719,Referral,Discount Seeker,2025-02-22
+CUST_0720,Social Ads,Mid Tier,2025-07-20
+CUST_0721,Organic,Mid Tier,2025-09-16
+CUST_0722,Organic,Mid Tier,2025-04-06
+CUST_0723,Paid Search,Mid Tier,2025-02-23
+CUST_0724,Social Ads,High Value,2025-04-14
+CUST_0725,Paid Search,Discount Seeker,2025-03-24
+CUST_0726,Paid Search,Mid Tier,2025-06-25
+CUST_0727,Paid Search,Discount Seeker,2025-09-17
+CUST_0728,Paid Search,High Value,2025-06-28
+CUST_0729,Organic,High Value,2025-02-07
+CUST_0730,Organic,Mid Tier,2025-04-05
+CUST_0731,Organic,Mid Tier,2025-07-26
+CUST_0732,Paid Search,Mid Tier,2025-04-10
+CUST_0733,Paid Search,High Value,2025-06-25
+CUST_0734,Organic,Discount Seeker,2025-07-28
+CUST_0735,Paid Search,Discount Seeker,2025-04-09
+CUST_0736,Referral,Discount Seeker,2025-07-14
+CUST_0737,Paid Search,High Value,2025-04-30
+CUST_0738,Organic,Mid Tier,2025-02-10
+CUST_0739,Organic,Mid Tier,2025-04-22
+CUST_0740,Organic,Mid Tier,2025-05-13
+CUST_0741,Paid Search,Mid Tier,2025-01-01
+CUST_0742,Paid Search,High Value,2025-09-25
+CUST_0743,Social Ads,Mid Tier,2025-06-08
+CUST_0744,Paid Search,Mid Tier,2025-01-11
+CUST_0745,Organic,Mid Tier,2025-09-18
+CUST_0746,Organic,High Value,2025-09-14
+CUST_0747,Organic,Mid Tier,2025-01-04
+CUST_0748,Organic,Mid Tier,2025-02-18
+CUST_0749,Referral,Mid Tier,2025-04-20
+CUST_0750,Social Ads,Mid Tier,2025-06-02
+CUST_0751,Paid Search,Mid Tier,2025-08-06
+CUST_0752,Organic,Discount Seeker,2025-05-08
+CUST_0753,Paid Search,Mid Tier,2025-07-03
+CUST_0754,Organic,Mid Tier,2025-01-04
+CUST_0755,Referral,Discount Seeker,2025-07-17
+CUST_0756,Paid Search,Mid Tier,2025-10-02
+CUST_0757,Organic,Discount Seeker,2025-06-07
+CUST_0758,Social Ads,Discount Seeker,2025-05-17
+CUST_0759,Paid Search,High Value,2025-03-31
+CUST_0760,Organic,Mid Tier,2025-10-14
+CUST_0761,Referral,Mid Tier,2025-01-10
+CUST_0762,Paid Search,Discount Seeker,2025-03-28
+CUST_0763,Paid Search,Mid Tier,2025-02-11
+CUST_0764,Paid Search,High Value,2025-09-17
+CUST_0765,Social Ads,Mid Tier,2025-05-25
+CUST_0766,Paid Search,High Value,2025-10-04
+CUST_0767,Paid Search,Discount Seeker,2025-07-19
+CUST_0768,Paid Search,Mid Tier,2025-06-17
+CUST_0769,Paid Search,Discount Seeker,2025-06-05
+CUST_0770,Organic,Discount Seeker,2025-03-02
+CUST_0771,Paid Search,Mid Tier,2025-06-18
+CUST_0772,Organic,Mid Tier,2025-07-25
+CUST_0773,Organic,Discount Seeker,2025-10-17
+CUST_0774,Social Ads,Discount Seeker,2025-06-14
+CUST_0775,Paid Search,Discount Seeker,2025-10-09
+CUST_0776,Social Ads,High Value,2025-10-11
+CUST_0777,Organic,Mid Tier,2025-06-06
+CUST_0778,Paid Search,High Value,2025-05-12
+CUST_0779,Referral,Discount Seeker,2025-02-12
+CUST_0780,Social Ads,Mid Tier,2025-03-22
+CUST_0781,Paid Search,Mid Tier,2025-09-21
+CUST_0782,Social Ads,High Value,2025-02-11
+CUST_0783,Organic,Mid Tier,2025-04-30
+CUST_0784,Organic,Discount Seeker,2025-07-29
+CUST_0785,Social Ads,High Value,2025-03-14
+CUST_0786,Organic,High Value,2025-10-20
+CUST_0787,Social Ads,Discount Seeker,2025-07-14
+CUST_0788,Organic,Discount Seeker,2025-01-09
+CUST_0789,Referral,High Value,2025-03-16
+CUST_0790,Organic,Mid Tier,2025-08-11
+CUST_0791,Paid Search,Discount Seeker,2025-09-16
+CUST_0792,Organic,Discount Seeker,2025-10-06
+CUST_0793,Organic,Mid Tier,2025-09-13
+CUST_0794,Paid Search,Mid Tier,2025-01-23
+CUST_0795,Paid Search,Mid Tier,2025-08-07
+CUST_0796,Organic,High Value,2025-02-03
+CUST_0797,Paid Search,Discount Seeker,2025-01-23
+CUST_0798,Paid Search,High Value,2025-07-27
+CUST_0799,Referral,High Value,2025-05-24
+CUST_0800,Referral,Discount Seeker,2025-07-14
+CUST_0801,Referral,Discount Seeker,2025-09-13
+CUST_0802,Organic,Discount Seeker,2025-01-21
+CUST_0803,Social Ads,Mid Tier,2025-06-08
+CUST_0804,Organic,Mid Tier,2025-09-08
+CUST_0805,Paid Search,Mid Tier,2025-05-13
+CUST_0806,Paid Search,Mid Tier,2025-06-07
+CUST_0807,Referral,Mid Tier,2025-05-30
+CUST_0808,Paid Search,Mid Tier,2025-09-30
+CUST_0809,Organic,Mid Tier,2025-01-15
+CUST_0810,Social Ads,Discount Seeker,2025-09-21
+CUST_0811,Paid Search,Discount Seeker,2025-09-02
+CUST_0812,Paid Search,High Value,2025-09-01
+CUST_0813,Social Ads,Mid Tier,2025-05-04
+CUST_0814,Organic,High Value,2025-06-04
+CUST_0815,Paid Search,Mid Tier,2025-04-21
+CUST_0816,Social Ads,Mid Tier,2025-03-17
+CUST_0817,Social Ads,High Value,2025-09-20
+CUST_0818,Organic,Discount Seeker,2025-06-01
+CUST_0819,Organic,Mid Tier,2025-08-06
+CUST_0820,Paid Search,Discount Seeker,2025-01-31
+CUST_0821,Paid Search,High Value,2025-08-25
+CUST_0822,Organic,High Value,2025-07-17
+CUST_0823,Paid Search,Mid Tier,2025-10-27
+CUST_0824,Referral,High Value,2025-02-10
+CUST_0825,Social Ads,Mid Tier,2025-06-12
+CUST_0826,Paid Search,Discount Seeker,2025-06-03
+CUST_0827,Organic,High Value,2025-06-11
+CUST_0828,Paid Search,High Value,2025-01-17
+CUST_0829,Social Ads,Mid Tier,2025-05-22
+CUST_0830,Paid Search,Mid Tier,2025-03-31
+CUST_0831,Organic,Mid Tier,2025-07-05
+CUST_0832,Organic,Mid Tier,2025-03-11
+CUST_0833,Organic,Discount Seeker,2025-05-11
+CUST_0834,Referral,High Value,2025-07-06
+CUST_0835,Referral,Mid Tier,2025-01-20
+CUST_0836,Organic,Mid Tier,2025-08-25
+CUST_0837,Referral,Discount Seeker,2025-08-03
+CUST_0838,Social Ads,Mid Tier,2025-01-18
+CUST_0839,Organic,Mid Tier,2025-01-20
+CUST_0840,Organic,High Value,2025-09-13
+CUST_0841,Paid Search,High Value,2025-03-26
+CUST_0842,Referral,High Value,2025-09-16
+CUST_0843,Organic,Discount Seeker,2025-05-30
+CUST_0844,Organic,Mid Tier,2025-04-13
+CUST_0845,Paid Search,Discount Seeker,2025-03-24
+CUST_0846,Social Ads,High Value,2025-07-17
+CUST_0847,Organic,Discount Seeker,2025-02-02
+CUST_0848,Referral,Discount Seeker,2025-05-01
+CUST_0849,Paid Search,High Value,2025-04-14
+CUST_0850,Social Ads,High Value,2025-02-16
+CUST_0851,Paid Search,High Value,2025-04-16
+CUST_0852,Paid Search,Discount Seeker,2025-06-08
+CUST_0853,Social Ads,High Value,2025-07-23
+CUST_0854,Social Ads,Mid Tier,2025-01-26
+CUST_0855,Paid Search,Mid Tier,2025-09-19
+CUST_0856,Organic,Discount Seeker,2025-09-21
+CUST_0857,Referral,Mid Tier,2025-07-27
+CUST_0858,Social Ads,Mid Tier,2025-10-05
+CUST_0859,Organic,Discount Seeker,2025-05-09
+CUST_0860,Organic,High Value,2025-09-04
+CUST_0861,Referral,Discount Seeker,2025-08-07
+CUST_0862,Referral,High Value,2025-06-18
+CUST_0863,Referral,Mid Tier,2025-02-23
+CUST_0864,Organic,Discount Seeker,2025-06-17
+CUST_0865,Paid Search,Mid Tier,2025-09-28
+CUST_0866,Social Ads,Mid Tier,2025-10-23
+CUST_0867,Social Ads,Mid Tier,2025-05-15
+CUST_0868,Referral,Mid Tier,2025-03-16
+CUST_0869,Paid Search,Mid Tier,2025-08-13
+CUST_0870,Paid Search,Mid Tier,2025-01-23
+CUST_0871,Referral,Mid Tier,2025-02-15
+CUST_0872,Paid Search,Mid Tier,2025-06-18
+CUST_0873,Social Ads,Mid Tier,2025-10-25
+CUST_0874,Organic,Mid Tier,2025-04-09
+CUST_0875,Referral,Mid Tier,2025-05-13
+CUST_0876,Social Ads,High Value,2025-04-07
+CUST_0877,Organic,Discount Seeker,2025-05-13
+CUST_0878,Organic,Mid Tier,2025-01-03
+CUST_0879,Organic,High Value,2025-06-28
+CUST_0880,Organic,Mid Tier,2025-06-28
+CUST_0881,Organic,Discount Seeker,2025-04-05
+CUST_0882,Organic,High Value,2025-03-21
+CUST_0883,Social Ads,High Value,2025-08-17
+CUST_0884,Organic,High Value,2025-02-26
+CUST_0885,Paid Search,High Value,2025-01-15
+CUST_0886,Organic,Discount Seeker,2025-01-13
+CUST_0887,Organic,Discount Seeker,2025-09-22
+CUST_0888,Paid Search,High Value,2025-04-20
+CUST_0889,Paid Search,Discount Seeker,2025-01-31
+CUST_0890,Referral,High Value,2025-09-21
+CUST_0891,Organic,Mid Tier,2025-02-14
+CUST_0892,Social Ads,Discount Seeker,2025-04-12
+CUST_0893,Paid Search,Mid Tier,2025-01-07
+CUST_0894,Paid Search,High Value,2025-07-23
+CUST_0895,Referral,Mid Tier,2025-07-29
+CUST_0896,Social Ads,Discount Seeker,2025-08-15
+CUST_0897,Paid Search,Mid Tier,2025-03-20
+CUST_0898,Paid Search,High Value,2025-04-09
+CUST_0899,Paid Search,High Value,2025-10-09
+CUST_0900,Organic,Mid Tier,2025-09-04
+CUST_0901,Organic,Mid Tier,2025-01-12
+CUST_0902,Paid Search,Discount Seeker,2025-07-27
+CUST_0903,Paid Search,Discount Seeker,2025-09-01
+CUST_0904,Organic,Discount Seeker,2025-06-17
+CUST_0905,Social Ads,Discount Seeker,2025-07-11
+CUST_0906,Referral,High Value,2025-01-01
+CUST_0907,Organic,Mid Tier,2025-01-10
+CUST_0908,Paid Search,Mid Tier,2025-01-11
+CUST_0909,Paid Search,Mid Tier,2025-02-17
+CUST_0910,Paid Search,Discount Seeker,2025-10-25
+CUST_0911,Referral,Mid Tier,2025-07-10
+CUST_0912,Social Ads,Discount Seeker,2025-08-23
+CUST_0913,Social Ads,Mid Tier,2025-03-30
+CUST_0914,Social Ads,Mid Tier,2025-10-09
+CUST_0915,Social Ads,Mid Tier,2025-03-01
+CUST_0916,Social Ads,High Value,2025-09-28
+CUST_0917,Paid Search,High Value,2025-01-10
+CUST_0918,Paid Search,Mid Tier,2025-01-07
+CUST_0919,Organic,High Value,2025-01-24
+CUST_0920,Organic,Discount Seeker,2025-08-26
+CUST_0921,Paid Search,High Value,2025-03-19
+CUST_0922,Social Ads,High Value,2025-05-16
+CUST_0923,Organic,Discount Seeker,2025-05-22
+CUST_0924,Organic,High Value,2025-08-25
+CUST_0925,Paid Search,Discount Seeker,2025-04-15
+CUST_0926,Paid Search,Discount Seeker,2025-01-03
+CUST_0927,Paid Search,High Value,2025-04-26
+CUST_0928,Social Ads,Mid Tier,2025-03-28
+CUST_0929,Organic,Mid Tier,2025-08-08
+CUST_0930,Referral,Discount Seeker,2025-08-14
+CUST_0931,Paid Search,Discount Seeker,2025-01-28
+CUST_0932,Organic,Discount Seeker,2025-08-26
+CUST_0933,Organic,Mid Tier,2025-01-22
+CUST_0934,Referral,Mid Tier,2025-07-05
+CUST_0935,Referral,Mid Tier,2025-04-27
+CUST_0936,Paid Search,Discount Seeker,2025-04-01
+CUST_0937,Social Ads,Mid Tier,2025-05-25
+CUST_0938,Paid Search,Mid Tier,2025-04-04
+CUST_0939,Social Ads,Mid Tier,2025-08-27
+CUST_0940,Paid Search,Discount Seeker,2025-10-18
+CUST_0941,Paid Search,Discount Seeker,2025-09-02
+CUST_0942,Social Ads,High Value,2025-05-12
+CUST_0943,Paid Search,High Value,2025-05-31
+CUST_0944,Organic,Mid Tier,2025-05-15
+CUST_0945,Organic,Mid Tier,2025-08-27
+CUST_0946,Paid Search,Mid Tier,2025-06-15
+CUST_0947,Referral,High Value,2025-05-21
+CUST_0948,Social Ads,Mid Tier,2025-05-03
+CUST_0949,Social Ads,Mid Tier,2025-04-23
+CUST_0950,Organic,Mid Tier,2025-06-15
+CUST_0951,Organic,Mid Tier,2025-07-26
+CUST_0952,Paid Search,Discount Seeker,2025-05-10
+CUST_0953,Paid Search,Mid Tier,2025-08-30
+CUST_0954,Paid Search,Discount Seeker,2025-09-06
+CUST_0955,Social Ads,Mid Tier,2025-05-09
+CUST_0956,Social Ads,Mid Tier,2025-09-30
+CUST_0957,Referral,Mid Tier,2025-02-21
+CUST_0958,Organic,High Value,2025-10-07
+CUST_0959,Organic,Mid Tier,2025-03-30
+CUST_0960,Organic,Mid Tier,2025-06-19
+CUST_0961,Organic,Discount Seeker,2025-03-27
+CUST_0962,Organic,Mid Tier,2025-05-13
+CUST_0963,Paid Search,High Value,2025-04-13
+CUST_0964,Paid Search,Mid Tier,2025-07-31
+CUST_0965,Social Ads,High Value,2025-01-25
+CUST_0966,Organic,Discount Seeker,2025-09-09
+CUST_0967,Social Ads,Discount Seeker,2025-09-29
+CUST_0968,Paid Search,Mid Tier,2025-06-18
+CUST_0969,Organic,Mid Tier,2025-06-14
+CUST_0970,Paid Search,Mid Tier,2025-07-29
+CUST_0971,Paid Search,Mid Tier,2025-03-01
+CUST_0972,Paid Search,Discount Seeker,2025-08-13
+CUST_0973,Paid Search,Discount Seeker,2025-03-07
+CUST_0974,Social Ads,Mid Tier,2025-07-22
+CUST_0975,Organic,Mid Tier,2025-04-02
+CUST_0976,Organic,High Value,2025-08-12
+CUST_0977,Organic,High Value,2025-08-26
+CUST_0978,Organic,High Value,2025-03-04
+CUST_0979,Organic,Mid Tier,2025-07-05
+CUST_0980,Paid Search,Discount Seeker,2025-05-30
+CUST_0981,Social Ads,Mid Tier,2025-03-30
+CUST_0982,Social Ads,High Value,2025-06-26
+CUST_0983,Referral,High Value,2025-10-25
+CUST_0984,Organic,Mid Tier,2025-01-01
+CUST_0985,Paid Search,Discount Seeker,2025-10-15
+CUST_0986,Social Ads,Mid Tier,2025-09-14
+CUST_0987,Organic,Discount Seeker,2025-06-08
+CUST_0988,Paid Search,Discount Seeker,2025-07-03
+CUST_0989,Organic,High Value,2025-04-21
+CUST_0990,Referral,Mid Tier,2025-02-08
+CUST_0991,Organic,Discount Seeker,2025-06-21
+CUST_0992,Referral,Mid Tier,2025-09-02
+CUST_0993,Referral,High Value,2025-03-11
+CUST_0994,Paid Search,Discount Seeker,2025-08-04
+CUST_0995,Social Ads,Discount Seeker,2025-08-13
+CUST_0996,Organic,Mid Tier,2025-08-16
+CUST_0997,Organic,Mid Tier,2025-04-13
+CUST_0998,Paid Search,High Value,2025-04-28
+CUST_0999,Social Ads,Discount Seeker,2025-05-05
+CUST_1000,Paid Search,Mid Tier,2025-09-14
+CUST_1001,Paid Search,High Value,2025-09-28
+CUST_1002,Organic,Mid Tier,2025-05-05
+CUST_1003,Paid Search,Discount Seeker,2025-10-18
+CUST_1004,Paid Search,Discount Seeker,2025-06-21
+CUST_1005,Organic,Mid Tier,2025-04-26
+CUST_1006,Organic,High Value,2025-01-01
+CUST_1007,Social Ads,Discount Seeker,2025-07-03
+CUST_1008,Organic,Discount Seeker,2025-07-13
+CUST_1009,Referral,Mid Tier,2025-10-18
+CUST_1010,Organic,Mid Tier,2025-08-04
+CUST_1011,Referral,Mid Tier,2025-01-09
+CUST_1012,Organic,Mid Tier,2025-06-20
+CUST_1013,Organic,High Value,2025-08-11
+CUST_1014,Social Ads,High Value,2025-05-29
+CUST_1015,Organic,High Value,2025-05-09
+CUST_1016,Paid Search,Discount Seeker,2025-08-31
+CUST_1017,Referral,High Value,2025-07-03
+CUST_1018,Social Ads,High Value,2025-07-24
+CUST_1019,Paid Search,Mid Tier,2025-05-20
+CUST_1020,Organic,High Value,2025-03-25
+CUST_1021,Social Ads,High Value,2025-06-05
+CUST_1022,Referral,Mid Tier,2025-10-15
+CUST_1023,Social Ads,Mid Tier,2025-06-30
+CUST_1024,Organic,Mid Tier,2025-08-01
+CUST_1025,Referral,Discount Seeker,2025-02-07
+CUST_1026,Organic,High Value,2025-10-24
+CUST_1027,Social Ads,Discount Seeker,2025-03-15
+CUST_1028,Organic,Discount Seeker,2025-10-19
+CUST_1029,Referral,Discount Seeker,2025-05-14
+CUST_1030,Organic,Mid Tier,2025-10-03
+CUST_1031,Organic,Mid Tier,2025-09-25
+CUST_1032,Referral,Mid Tier,2025-08-15
+CUST_1033,Organic,Mid Tier,2025-10-02
+CUST_1034,Social Ads,High Value,2025-07-02
+CUST_1035,Organic,Discount Seeker,2025-09-12
+CUST_1036,Organic,Mid Tier,2025-02-21
+CUST_1037,Organic,Discount Seeker,2025-01-22
+CUST_1038,Organic,Mid Tier,2025-06-13
+CUST_1039,Organic,High Value,2025-08-31
+CUST_1040,Paid Search,Mid Tier,2025-08-18
+CUST_1041,Paid Search,Mid Tier,2025-06-08
+CUST_1042,Referral,Mid Tier,2025-06-06
+CUST_1043,Referral,Mid Tier,2025-07-02
+CUST_1044,Referral,High Value,2025-09-18
+CUST_1045,Paid Search,Mid Tier,2025-09-10
+CUST_1046,Organic,Mid Tier,2025-02-02
+CUST_1047,Paid Search,Discount Seeker,2025-06-28
+CUST_1048,Referral,High Value,2025-04-25
+CUST_1049,Social Ads,Mid Tier,2025-08-28
+CUST_1050,Paid Search,Mid Tier,2025-06-01
+CUST_1051,Referral,Mid Tier,2025-10-25
+CUST_1052,Paid Search,Mid Tier,2025-05-10
+CUST_1053,Paid Search,Mid Tier,2025-07-23
+CUST_1054,Paid Search,Discount Seeker,2025-02-02
+CUST_1055,Paid Search,Mid Tier,2025-10-07
+CUST_1056,Referral,Mid Tier,2025-02-16
+CUST_1057,Social Ads,High Value,2025-04-24
+CUST_1058,Paid Search,Mid Tier,2025-09-09
+CUST_1059,Organic,Mid Tier,2025-10-18
+CUST_1060,Referral,High Value,2025-05-26
+CUST_1061,Social Ads,Mid Tier,2025-05-26
+CUST_1062,Organic,Mid Tier,2025-01-15
+CUST_1063,Paid Search,Discount Seeker,2025-10-21
+CUST_1064,Organic,Mid Tier,2025-01-05
+CUST_1065,Organic,Mid Tier,2025-01-08
+CUST_1066,Social Ads,Mid Tier,2025-05-23
+CUST_1067,Organic,High Value,2025-01-02
+CUST_1068,Referral,High Value,2025-02-19
+CUST_1069,Paid Search,Mid Tier,2025-07-08
+CUST_1070,Organic,Discount Seeker,2025-07-31
+CUST_1071,Social Ads,High Value,2025-03-31
+CUST_1072,Organic,Mid Tier,2025-08-27
+CUST_1073,Organic,Discount Seeker,2025-07-02
+CUST_1074,Social Ads,Discount Seeker,2025-03-10
+CUST_1075,Social Ads,Mid Tier,2025-08-02
+CUST_1076,Organic,Mid Tier,2025-06-27
+CUST_1077,Organic,Mid Tier,2025-09-01
+CUST_1078,Organic,Discount Seeker,2025-02-16
+CUST_1079,Organic,High Value,2025-03-11
+CUST_1080,Organic,Discount Seeker,2025-04-02
+CUST_1081,Paid Search,High Value,2025-04-13
+CUST_1082,Social Ads,Discount Seeker,2025-09-24
+CUST_1083,Social Ads,High Value,2025-08-08
+CUST_1084,Social Ads,High Value,2025-06-13
+CUST_1085,Social Ads,High Value,2025-06-12
+CUST_1086,Referral,Mid Tier,2025-09-23
+CUST_1087,Referral,Mid Tier,2025-05-15
+CUST_1088,Referral,High Value,2025-03-09
+CUST_1089,Organic,Mid Tier,2025-02-11
+CUST_1090,Organic,Mid Tier,2025-04-10
+CUST_1091,Paid Search,Discount Seeker,2025-07-15
+CUST_1092,Organic,Discount Seeker,2025-05-22
+CUST_1093,Paid Search,Mid Tier,2025-05-07
+CUST_1094,Paid Search,High Value,2025-05-25
+CUST_1095,Organic,Mid Tier,2025-10-20
+CUST_1096,Organic,Discount Seeker,2025-10-27
+CUST_1097,Paid Search,High Value,2025-02-18
+CUST_1098,Social Ads,Mid Tier,2025-02-04
+CUST_1099,Social Ads,Discount Seeker,2025-03-15
+CUST_1100,Paid Search,Discount Seeker,2025-09-13
+CUST_1101,Paid Search,Mid Tier,2025-05-18
+CUST_1102,Organic,Mid Tier,2025-09-17
+CUST_1103,Referral,Mid Tier,2025-07-14
+CUST_1104,Social Ads,Discount Seeker,2025-06-15
+CUST_1105,Paid Search,High Value,2025-03-26
+CUST_1106,Referral,High Value,2025-04-14
+CUST_1107,Paid Search,Mid Tier,2025-02-14
+CUST_1108,Organic,High Value,2025-06-05
+CUST_1109,Social Ads,Mid Tier,2025-03-26
+CUST_1110,Paid Search,Mid Tier,2025-03-29
+CUST_1111,Paid Search,Discount Seeker,2025-01-12
+CUST_1112,Organic,Discount Seeker,2025-08-28
+CUST_1113,Organic,Mid Tier,2025-10-09
+CUST_1114,Social Ads,Discount Seeker,2025-05-30
+CUST_1115,Social Ads,Mid Tier,2025-06-10
+CUST_1116,Paid Search,Mid Tier,2025-10-05
+CUST_1117,Paid Search,High Value,2025-06-03
+CUST_1118,Referral,Discount Seeker,2025-07-06
+CUST_1119,Paid Search,Discount Seeker,2025-05-09
+CUST_1120,Social Ads,Discount Seeker,2025-06-04
+CUST_1121,Referral,Discount Seeker,2025-06-06
+CUST_1122,Paid Search,Discount Seeker,2025-08-02
+CUST_1123,Social Ads,High Value,2025-07-01
+CUST_1124,Paid Search,Discount Seeker,2025-06-01
+CUST_1125,Organic,Mid Tier,2025-01-23
+CUST_1126,Organic,Mid Tier,2025-09-29
+CUST_1127,Organic,Mid Tier,2025-09-24
+CUST_1128,Referral,Mid Tier,2025-02-25
+CUST_1129,Referral,Mid Tier,2025-03-29
+CUST_1130,Social Ads,High Value,2025-10-20
+CUST_1131,Social Ads,High Value,2025-04-07
+CUST_1132,Organic,Mid Tier,2025-09-01
+CUST_1133,Paid Search,Discount Seeker,2025-08-24
+CUST_1134,Referral,Mid Tier,2025-09-16
+CUST_1135,Social Ads,Mid Tier,2025-01-05
+CUST_1136,Organic,Mid Tier,2025-05-25
+CUST_1137,Organic,Mid Tier,2025-06-19
+CUST_1138,Organic,High Value,2025-09-09
+CUST_1139,Paid Search,Discount Seeker,2025-03-09
+CUST_1140,Referral,High Value,2025-04-03
+CUST_1141,Organic,Discount Seeker,2025-02-23
+CUST_1142,Referral,Discount Seeker,2025-08-17
+CUST_1143,Social Ads,Mid Tier,2025-10-27
+CUST_1144,Social Ads,Discount Seeker,2025-02-12
+CUST_1145,Organic,Mid Tier,2025-03-11
+CUST_1146,Organic,Discount Seeker,2025-04-03
+CUST_1147,Referral,Discount Seeker,2025-09-24
+CUST_1148,Social Ads,Discount Seeker,2025-05-14
+CUST_1149,Organic,Mid Tier,2025-03-26
+CUST_1150,Social Ads,Discount Seeker,2025-04-07
+CUST_1151,Paid Search,Discount Seeker,2025-06-29
+CUST_1152,Social Ads,Mid Tier,2025-04-27
+CUST_1153,Paid Search,Discount Seeker,2025-02-12
+CUST_1154,Paid Search,Discount Seeker,2025-09-04
+CUST_1155,Organic,Mid Tier,2025-05-07
+CUST_1156,Paid Search,Discount Seeker,2025-03-19
+CUST_1157,Paid Search,Mid Tier,2025-08-07
+CUST_1158,Paid Search,Mid Tier,2025-08-12
+CUST_1159,Organic,High Value,2025-02-16
+CUST_1160,Referral,High Value,2025-01-23
+CUST_1161,Paid Search,Discount Seeker,2025-01-14
+CUST_1162,Referral,Mid Tier,2025-08-18
+CUST_1163,Social Ads,Mid Tier,2025-07-07
+CUST_1164,Paid Search,High Value,2025-08-26
+CUST_1165,Paid Search,Mid Tier,2025-07-07
+CUST_1166,Social Ads,Discount Seeker,2025-05-01
+CUST_1167,Social Ads,Discount Seeker,2025-06-26
+CUST_1168,Organic,High Value,2025-08-05
+CUST_1169,Social Ads,Mid Tier,2025-04-30
+CUST_1170,Paid Search,Mid Tier,2025-10-02
+CUST_1171,Organic,Mid Tier,2025-09-27
+CUST_1172,Referral,Mid Tier,2025-08-29
+CUST_1173,Paid Search,Mid Tier,2025-10-25
+CUST_1174,Referral,Mid Tier,2025-04-28
+CUST_1175,Organic,Mid Tier,2025-02-04
+CUST_1176,Referral,Mid Tier,2025-05-26
+CUST_1177,Organic,Mid Tier,2025-08-12
+CUST_1178,Organic,Discount Seeker,2025-08-22
+CUST_1179,Paid Search,Discount Seeker,2025-04-27
+CUST_1180,Paid Search,Mid Tier,2025-03-29
+CUST_1181,Referral,Discount Seeker,2025-05-14
+CUST_1182,Paid Search,Discount Seeker,2025-08-30
+CUST_1183,Paid Search,High Value,2025-01-19
+CUST_1184,Paid Search,Mid Tier,2025-04-09
+CUST_1185,Paid Search,Mid Tier,2025-03-10
+CUST_1186,Social Ads,Discount Seeker,2025-08-30
+CUST_1187,Organic,High Value,2025-05-21
+CUST_1188,Social Ads,Mid Tier,2025-01-27
+CUST_1189,Paid Search,Mid Tier,2025-03-20
+CUST_1190,Referral,Mid Tier,2025-01-14
+CUST_1191,Organic,Discount Seeker,2025-05-23
+CUST_1192,Organic,Mid Tier,2025-10-27
+CUST_1193,Social Ads,Discount Seeker,2025-06-20
+CUST_1194,Social Ads,Discount Seeker,2025-09-18
+CUST_1195,Social Ads,Discount Seeker,2025-08-11
+CUST_1196,Paid Search,High Value,2025-09-22
+CUST_1197,Paid Search,Discount Seeker,2025-04-04
+CUST_1198,Referral,High Value,2025-10-13
+CUST_1199,Paid Search,Mid Tier,2025-03-13
+CUST_1200,Referral,Discount Seeker,2025-05-12
+CUST_1201,Organic,Mid Tier,2025-07-24
+CUST_1202,Organic,Mid Tier,2025-03-28
+CUST_1203,Social Ads,Mid Tier,2025-03-21
+CUST_1204,Referral,Discount Seeker,2025-02-09
+CUST_1205,Paid Search,Discount Seeker,2025-01-02
+CUST_1206,Paid Search,Mid Tier,2025-05-31
+CUST_1207,Organic,Discount Seeker,2025-10-24
+CUST_1208,Organic,High Value,2025-03-08
+CUST_1209,Paid Search,High Value,2025-05-13
+CUST_1210,Organic,Mid Tier,2025-10-08
+CUST_1211,Referral,Discount Seeker,2025-08-20
+CUST_1212,Social Ads,High Value,2025-01-02
+CUST_1213,Organic,High Value,2025-05-31
+CUST_1214,Organic,High Value,2025-02-12
+CUST_1215,Paid Search,Discount Seeker,2025-03-16
+CUST_1216,Organic,High Value,2025-03-15
+CUST_1217,Organic,Mid Tier,2025-07-03
+CUST_1218,Organic,Discount Seeker,2025-03-01
+CUST_1219,Referral,High Value,2025-03-17
+CUST_1220,Paid Search,Mid Tier,2025-03-09
+CUST_1221,Paid Search,Mid Tier,2025-04-18
+CUST_1222,Paid Search,Discount Seeker,2025-07-16
+CUST_1223,Social Ads,Mid Tier,2025-04-30
+CUST_1224,Organic,Mid Tier,2025-04-09
+CUST_1225,Paid Search,High Value,2025-06-05
+CUST_1226,Social Ads,Discount Seeker,2025-07-04
+CUST_1227,Organic,Discount Seeker,2025-01-05
+CUST_1228,Organic,High Value,2025-09-25
+CUST_1229,Social Ads,Mid Tier,2025-10-02
+CUST_1230,Paid Search,Discount Seeker,2025-06-30
+CUST_1231,Paid Search,High Value,2025-06-22
+CUST_1232,Organic,Mid Tier,2025-07-28
+CUST_1233,Paid Search,Mid Tier,2025-05-13
+CUST_1234,Referral,Mid Tier,2025-04-20
+CUST_1235,Paid Search,Mid Tier,2025-04-16
+CUST_1236,Paid Search,Mid Tier,2025-02-17
+CUST_1237,Paid Search,High Value,2025-09-10
+CUST_1238,Organic,Mid Tier,2025-04-07
+CUST_1239,Paid Search,Discount Seeker,2025-03-27
+CUST_1240,Paid Search,Mid Tier,2025-10-17
+CUST_1241,Social Ads,High Value,2025-06-02
+CUST_1242,Organic,Discount Seeker,2025-07-06
+CUST_1243,Organic,High Value,2025-03-15
+CUST_1244,Paid Search,Discount Seeker,2025-03-25
+CUST_1245,Organic,Mid Tier,2025-08-07
+CUST_1246,Paid Search,Discount Seeker,2025-05-16
+CUST_1247,Organic,High Value,2025-02-14
+CUST_1248,Paid Search,High Value,2025-09-08
+CUST_1249,Social Ads,Mid Tier,2025-05-01
+CUST_1250,Social Ads,High Value,2025-07-20
+CUST_1251,Paid Search,High Value,2025-04-13
+CUST_1252,Paid Search,Discount Seeker,2025-06-18
+CUST_1253,Paid Search,Discount Seeker,2025-08-21
+CUST_1254,Organic,High Value,2025-09-23
+CUST_1255,Paid Search,Discount Seeker,2025-03-04
+CUST_1256,Social Ads,Discount Seeker,2025-07-21
+CUST_1257,Referral,Discount Seeker,2025-10-02
+CUST_1258,Social Ads,Mid Tier,2025-07-12
+CUST_1259,Organic,Mid Tier,2025-02-12
+CUST_1260,Social Ads,Mid Tier,2025-02-26
+CUST_1261,Paid Search,Mid Tier,2025-03-02
+CUST_1262,Organic,Discount Seeker,2025-02-01
+CUST_1263,Organic,High Value,2025-08-15
+CUST_1264,Social Ads,Mid Tier,2025-10-17
+CUST_1265,Organic,High Value,2025-06-05
+CUST_1266,Social Ads,Discount Seeker,2025-06-29
+CUST_1267,Paid Search,Mid Tier,2025-08-21
+CUST_1268,Social Ads,Mid Tier,2025-05-05
+CUST_1269,Organic,Discount Seeker,2025-05-22
+CUST_1270,Organic,Discount Seeker,2025-06-26
+CUST_1271,Social Ads,High Value,2025-04-02
+CUST_1272,Organic,Discount Seeker,2025-01-19
+CUST_1273,Organic,Discount Seeker,2025-06-20
+CUST_1274,Organic,High Value,2025-09-04
+CUST_1275,Paid Search,Discount Seeker,2025-01-22
+CUST_1276,Organic,Mid Tier,2025-03-06
+CUST_1277,Paid Search,Mid Tier,2025-03-20
+CUST_1278,Paid Search,Mid Tier,2025-08-30
+CUST_1279,Social Ads,Mid Tier,2025-06-01
+CUST_1280,Organic,High Value,2025-06-10
+CUST_1281,Organic,High Value,2025-07-13
+CUST_1282,Organic,High Value,2025-03-24
+CUST_1283,Organic,Mid Tier,2025-08-03
+CUST_1284,Organic,Mid Tier,2025-01-10
+CUST_1285,Social Ads,High Value,2025-02-04
+CUST_1286,Social Ads,Mid Tier,2025-09-02
+CUST_1287,Organic,Mid Tier,2025-07-17
+CUST_1288,Organic,Mid Tier,2025-02-22
+CUST_1289,Organic,Discount Seeker,2025-05-12
+CUST_1290,Organic,Mid Tier,2025-01-16
+CUST_1291,Organic,Discount Seeker,2025-07-21
+CUST_1292,Referral,High Value,2025-08-15
+CUST_1293,Organic,Discount Seeker,2025-03-25
+CUST_1294,Organic,Discount Seeker,2025-04-16
+CUST_1295,Organic,Discount Seeker,2025-03-13
+CUST_1296,Organic,Mid Tier,2025-04-27
+CUST_1297,Paid Search,Mid Tier,2025-03-23
+CUST_1298,Paid Search,Mid Tier,2025-03-16
+CUST_1299,Referral,Mid Tier,2025-05-10
+CUST_1300,Organic,Discount Seeker,2025-09-15
+CUST_1301,Paid Search,Discount Seeker,2025-08-17
+CUST_1302,Organic,Mid Tier,2025-03-31
+CUST_1303,Referral,High Value,2025-10-10
+CUST_1304,Paid Search,Mid Tier,2025-03-05
+CUST_1305,Social Ads,High Value,2025-10-01
+CUST_1306,Social Ads,High Value,2025-04-03
+CUST_1307,Organic,Mid Tier,2025-06-12
+CUST_1308,Referral,Discount Seeker,2025-03-02
+CUST_1309,Paid Search,High Value,2025-08-17
+CUST_1310,Social Ads,High Value,2025-04-06
+CUST_1311,Organic,High Value,2025-09-19
+CUST_1312,Social Ads,Discount Seeker,2025-01-25
+CUST_1313,Organic,Mid Tier,2025-05-31
+CUST_1314,Paid Search,High Value,2025-02-17
+CUST_1315,Paid Search,High Value,2025-09-24
+CUST_1316,Referral,Mid Tier,2025-05-06
+CUST_1317,Organic,Mid Tier,2025-07-22
+CUST_1318,Paid Search,Mid Tier,2025-09-21
+CUST_1319,Referral,Mid Tier,2025-06-10
+CUST_1320,Social Ads,Discount Seeker,2025-01-18
+CUST_1321,Organic,Mid Tier,2025-03-08
+CUST_1322,Organic,Mid Tier,2025-03-05
+CUST_1323,Paid Search,High Value,2025-10-02
+CUST_1324,Referral,Discount Seeker,2025-09-30
+CUST_1325,Organic,Discount Seeker,2025-05-24
+CUST_1326,Social Ads,Discount Seeker,2025-09-25
+CUST_1327,Organic,Mid Tier,2025-03-15
+CUST_1328,Organic,High Value,2025-07-23
+CUST_1329,Paid Search,Discount Seeker,2025-04-28
+CUST_1330,Paid Search,Discount Seeker,2025-03-14
+CUST_1331,Referral,High Value,2025-03-17
+CUST_1332,Organic,Mid Tier,2025-05-06
+CUST_1333,Organic,Mid Tier,2025-04-12
+CUST_1334,Social Ads,Discount Seeker,2025-03-05
+CUST_1335,Social Ads,Mid Tier,2025-04-11
+CUST_1336,Social Ads,Mid Tier,2025-02-08
+CUST_1337,Paid Search,Mid Tier,2025-10-18
+CUST_1338,Organic,Mid Tier,2025-04-24
+CUST_1339,Social Ads,Mid Tier,2025-02-02
+CUST_1340,Organic,High Value,2025-06-22
+CUST_1341,Paid Search,Discount Seeker,2025-09-22
+CUST_1342,Social Ads,Mid Tier,2025-04-18
+CUST_1343,Organic,Mid Tier,2025-09-11
+CUST_1344,Organic,High Value,2025-07-03
+CUST_1345,Social Ads,High Value,2025-08-10
+CUST_1346,Organic,Mid Tier,2025-03-30
+CUST_1347,Organic,High Value,2025-01-12
+CUST_1348,Organic,High Value,2025-04-14
+CUST_1349,Organic,Discount Seeker,2025-10-05
+CUST_1350,Paid Search,Mid Tier,2025-08-26
+CUST_1351,Referral,Mid Tier,2025-08-24
+CUST_1352,Social Ads,Mid Tier,2025-09-21
+CUST_1353,Paid Search,Discount Seeker,2025-04-22
+CUST_1354,Organic,Mid Tier,2025-04-07
+CUST_1355,Social Ads,Discount Seeker,2025-10-05
+CUST_1356,Paid Search,Discount Seeker,2025-06-21
+CUST_1357,Organic,Mid Tier,2025-03-31
+CUST_1358,Organic,Mid Tier,2025-03-25
+CUST_1359,Referral,Discount Seeker,2025-09-21
+CUST_1360,Paid Search,Mid Tier,2025-01-17
+CUST_1361,Referral,Mid Tier,2025-01-19
+CUST_1362,Organic,Mid Tier,2025-08-10
+CUST_1363,Organic,Mid Tier,2025-01-01
+CUST_1364,Paid Search,High Value,2025-02-21
+CUST_1365,Organic,Mid Tier,2025-10-25
+CUST_1366,Organic,High Value,2025-05-08
+CUST_1367,Paid Search,Mid Tier,2025-08-07
+CUST_1368,Paid Search,Mid Tier,2025-05-27
+CUST_1369,Paid Search,Discount Seeker,2025-01-28
+CUST_1370,Organic,High Value,2025-02-25
+CUST_1371,Paid Search,Mid Tier,2025-08-17
+CUST_1372,Social Ads,Mid Tier,2025-01-29
+CUST_1373,Organic,High Value,2025-06-28
+CUST_1374,Social Ads,High Value,2025-04-15
+CUST_1375,Social Ads,High Value,2025-04-22
+CUST_1376,Paid Search,High Value,2025-10-13
+CUST_1377,Referral,Mid Tier,2025-07-01
+CUST_1378,Social Ads,Mid Tier,2025-07-04
+CUST_1379,Organic,Mid Tier,2025-04-16
+CUST_1380,Organic,High Value,2025-04-25
+CUST_1381,Organic,High Value,2025-07-25
+CUST_1382,Paid Search,High Value,2025-01-12
+CUST_1383,Organic,Mid Tier,2025-03-13
+CUST_1384,Social Ads,Mid Tier,2025-06-30
+CUST_1385,Social Ads,Mid Tier,2025-07-07
+CUST_1386,Paid Search,High Value,2025-01-28
+CUST_1387,Referral,High Value,2025-08-25
+CUST_1388,Organic,Discount Seeker,2025-06-12
+CUST_1389,Social Ads,High Value,2025-03-13
+CUST_1390,Paid Search,High Value,2025-08-14
+CUST_1391,Social Ads,High Value,2025-10-25
+CUST_1392,Social Ads,Discount Seeker,2025-05-08
+CUST_1393,Paid Search,Mid Tier,2025-03-27
+CUST_1394,Paid Search,Mid Tier,2025-03-31
+CUST_1395,Social Ads,Discount Seeker,2025-06-27
+CUST_1396,Paid Search,High Value,2025-01-15
+CUST_1397,Organic,Discount Seeker,2025-05-26
+CUST_1398,Social Ads,High Value,2025-01-08
+CUST_1399,Organic,Mid Tier,2025-01-12
+CUST_1400,Organic,Mid Tier,2025-05-10
+CUST_1401,Organic,Mid Tier,2025-08-12
+CUST_1402,Paid Search,Discount Seeker,2025-09-23
+CUST_1403,Social Ads,High Value,2025-01-27
+CUST_1404,Organic,Discount Seeker,2025-03-15
+CUST_1405,Paid Search,Mid Tier,2025-05-07
+CUST_1406,Paid Search,Mid Tier,2025-06-22
+CUST_1407,Social Ads,Discount Seeker,2025-10-24
+CUST_1408,Paid Search,High Value,2025-07-25
+CUST_1409,Social Ads,Discount Seeker,2025-06-11
+CUST_1410,Referral,Mid Tier,2025-01-19
+CUST_1411,Social Ads,Discount Seeker,2025-01-25
+CUST_1412,Social Ads,High Value,2025-02-15
+CUST_1413,Social Ads,Mid Tier,2025-07-18
+CUST_1414,Social Ads,Mid Tier,2025-04-10
+CUST_1415,Paid Search,Mid Tier,2025-03-14
+CUST_1416,Referral,High Value,2025-07-21
+CUST_1417,Organic,High Value,2025-09-02
+CUST_1418,Organic,Discount Seeker,2025-05-12
+CUST_1419,Social Ads,High Value,2025-09-22
+CUST_1420,Social Ads,Discount Seeker,2025-08-09
+CUST_1421,Referral,Discount Seeker,2025-08-03
+CUST_1422,Organic,High Value,2025-09-18
+CUST_1423,Organic,High Value,2025-02-25
+CUST_1424,Organic,Mid Tier,2025-08-16
+CUST_1425,Organic,High Value,2025-10-15
+CUST_1426,Organic,Mid Tier,2025-10-25
+CUST_1427,Paid Search,Mid Tier,2025-06-23
+CUST_1428,Paid Search,Mid Tier,2025-08-15
+CUST_1429,Referral,Mid Tier,2025-09-24
+CUST_1430,Organic,Mid Tier,2025-09-13
+CUST_1431,Social Ads,Mid Tier,2025-09-27
+CUST_1432,Organic,High Value,2025-09-07
+CUST_1433,Paid Search,Mid Tier,2025-04-25
+CUST_1434,Paid Search,Discount Seeker,2025-08-08
+CUST_1435,Paid Search,Mid Tier,2025-05-04
+CUST_1436,Social Ads,Mid Tier,2025-08-29
+CUST_1437,Paid Search,Mid Tier,2025-09-01
+CUST_1438,Organic,High Value,2025-10-08
+CUST_1439,Social Ads,High Value,2025-06-26
+CUST_1440,Social Ads,High Value,2025-05-23
+CUST_1441,Paid Search,Discount Seeker,2025-02-19
+CUST_1442,Paid Search,High Value,2025-07-11
+CUST_1443,Paid Search,Discount Seeker,2025-06-19
+CUST_1444,Paid Search,High Value,2025-06-04
+CUST_1445,Paid Search,Mid Tier,2025-07-22
+CUST_1446,Organic,Mid Tier,2025-09-13
+CUST_1447,Social Ads,Mid Tier,2025-02-14
+CUST_1448,Organic,Discount Seeker,2025-05-10
+CUST_1449,Organic,Discount Seeker,2025-08-05
+CUST_1450,Paid Search,Discount Seeker,2025-09-03
+CUST_1451,Social Ads,High Value,2025-08-22
+CUST_1452,Organic,Discount Seeker,2025-08-28
+CUST_1453,Social Ads,High Value,2025-09-14
+CUST_1454,Social Ads,Discount Seeker,2025-10-16
+CUST_1455,Organic,Mid Tier,2025-07-02
+CUST_1456,Paid Search,Mid Tier,2025-03-16
+CUST_1457,Paid Search,High Value,2025-06-19
+CUST_1458,Organic,High Value,2025-08-01
+CUST_1459,Social Ads,High Value,2025-01-31
+CUST_1460,Organic,Discount Seeker,2025-08-16
+CUST_1461,Referral,Discount Seeker,2025-06-13
+CUST_1462,Organic,Discount Seeker,2025-10-08
+CUST_1463,Paid Search,High Value,2025-03-05
+CUST_1464,Organic,Mid Tier,2025-09-30
+CUST_1465,Referral,Mid Tier,2025-05-15
+CUST_1466,Referral,Mid Tier,2025-06-22
+CUST_1467,Organic,Mid Tier,2025-07-18
+CUST_1468,Paid Search,Mid Tier,2025-06-23
+CUST_1469,Referral,Mid Tier,2025-09-29
+CUST_1470,Paid Search,High Value,2025-02-20
+CUST_1471,Social Ads,Mid Tier,2025-08-07
+CUST_1472,Paid Search,Mid Tier,2025-10-20
+CUST_1473,Paid Search,High Value,2025-03-08
+CUST_1474,Organic,Discount Seeker,2025-03-18
+CUST_1475,Organic,Mid Tier,2025-05-23
+CUST_1476,Organic,Discount Seeker,2025-08-06
+CUST_1477,Organic,Mid Tier,2025-10-15
+CUST_1478,Social Ads,Discount Seeker,2025-08-27
+CUST_1479,Organic,Discount Seeker,2025-08-27
+CUST_1480,Organic,Discount Seeker,2025-05-13
+CUST_1481,Organic,Mid Tier,2025-07-13
+CUST_1482,Paid Search,Mid Tier,2025-03-05
+CUST_1483,Organic,High Value,2025-05-19
+CUST_1484,Paid Search,Mid Tier,2025-02-26
+CUST_1485,Organic,High Value,2025-01-09
+CUST_1486,Paid Search,High Value,2025-09-14
+CUST_1487,Social Ads,High Value,2025-08-30
+CUST_1488,Organic,Mid Tier,2025-06-03
+CUST_1489,Social Ads,High Value,2025-01-05
+CUST_1490,Organic,Mid Tier,2025-01-28
+CUST_1491,Paid Search,Discount Seeker,2025-02-03
+CUST_1492,Social Ads,Discount Seeker,2025-08-04
+CUST_1493,Organic,Mid Tier,2025-03-03
+CUST_1494,Referral,Mid Tier,2025-03-17
+CUST_1495,Organic,Mid Tier,2025-09-16
+CUST_1496,Organic,Mid Tier,2025-09-20
+CUST_1497,Social Ads,Mid Tier,2025-08-17
+CUST_1498,Organic,High Value,2025-04-03
+CUST_1499,Organic,Discount Seeker,2025-06-23
+CUST_1500,Referral,High Value,2025-03-02
